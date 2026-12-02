@@ -24,6 +24,7 @@ All notable changes to `@homebridge-plugins/homebridge-govee` will be documented
 - feat(lights): add opt-in TV Sync modes in scene selector for H2A41 (#1427) (@ethanjnrg)
 - feat(sensors): show the probe temperatures of the h5191, h5192, h5194, h5196, h5198, h5199 (#1425)
 - chore(deps): dependency updates
+- feat(ui): add Scene Picker tab using shared HTTP client (#1420) (@ethanjnrg)
 
 ## v11.41.0 (2026-11-22)
 
